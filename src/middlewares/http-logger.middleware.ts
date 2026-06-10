@@ -2,7 +2,7 @@ import morgan, { StreamOptions } from 'morgan';
 import logger from '../utils/logger';
 
 const stream: StreamOptions = {
-  write: (message) => logger.http(message.trim()),
+  write: (message: string) => logger.http(message.trim()),
 };
 
 const morganMiddleware = morgan(

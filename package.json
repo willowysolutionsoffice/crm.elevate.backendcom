@@ -8,7 +8,7 @@
     "dev": "nodemon",
     "build": "tsc",
     "start": "node dist/server.js",
-    "render-build": "npm install && npx prisma generate && npm run build"
+    "render-build": "npm install --include=dev && npx prisma generate && npm run build"
   },
   "keywords": [],
   "author": "",
